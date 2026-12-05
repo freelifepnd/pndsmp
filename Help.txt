@@ -6,3 +6,4 @@ git add . (adds all new files to branch)
 git commit -m "(text)" (Sends message to git saying hi this was added and heres why)
 git push (publishes changes)
 git remove -v (shows current git branch)
+packwiz modrinth export -o "(name)" Exports a modrinth pack that with a custom name
