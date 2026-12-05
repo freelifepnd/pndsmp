@@ -1,0 +1,8 @@
+packwiz mr install (Mod name)
+packwiz cf install (modname but curseforge)
+packwiz list (lists all available mods)
+git status (shows changes)
+git add . (adds all new files to branch)
+git commit -m "(text)" (Sends message to git saying hi this was added and heres why)
+git push (publishes changes)
+git remove -v (shows current git branch)
