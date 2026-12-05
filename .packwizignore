@@ -3,3 +3,6 @@ installmods.ps1
 
 # Documentation
 Help.txt
+
+# Exported mod pack files
+*.mrpack
