@@ -1,0 +1,13 @@
+name = "SkyHUD for Hypixel Skyblock"
+filename = "SkyHUD-1.0.14+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YfhLlJko/versions/HBrHOVwy/SkyHUD-1.0.14%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "0bdce55196cd00f1fddf85735baa1e054e075557df06b36d5ed1e16b04b0309411c2b5e80ce20597a232001bc265df6efd300ed887b64bd03dd2e93ec1a6c924"
+
+[update]
+[update.modrinth]
+mod-id = "YfhLlJko"
+version = "HBrHOVwy"

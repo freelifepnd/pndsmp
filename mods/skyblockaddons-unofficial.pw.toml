@@ -1,0 +1,13 @@
+name = "SkyblockAddons for Hypixel Skyblock"
+filename = "SkyblockAddons-2.5.3+1244-for-MC-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/F35D4vTL/versions/ctnC9kJm/SkyblockAddons-2.5.3%2B1244-for-MC-26.3.jar"
+hash-format = "sha512"
+hash = "802947d0db3b622f1f16783820086abe2a4415d5e88e9eb695b894c386aa3c9c5ea2faa101a4b380b761dbcb6571a515dee38085098b0ef3370baeced9ac0021"
+
+[update]
+[update.modrinth]
+mod-id = "F35D4vTL"
+version = "ctnC9kJm"

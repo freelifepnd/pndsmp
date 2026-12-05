@@ -1,0 +1,13 @@
+name = "Feesh"
+filename = "Feesh-1.18.3+26.3-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QCpogurE/versions/Jp4ijoRt/Feesh-1.18.3%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "42f285629c63a38be5b2941cbed1b5c1c67d228d3a32c4a1fba8b5103322fb04ef86273230bddbd275b6091a9e20ceaa07ef399a92f2ab1151072aa2e9ca075e"
+
+[update]
+[update.modrinth]
+mod-id = "QCpogurE"
+version = "Jp4ijoRt"

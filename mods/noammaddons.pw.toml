@@ -1,0 +1,13 @@
+name = "NoammAddons | Hypixel Skyblock"
+filename = "NoammAddons-1.3.6-26.3-legit.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BLhlecF5/versions/oacN9uOJ/NoammAddons-1.3.6-26.3-legit.jar"
+hash-format = "sha512"
+hash = "82b314ad93459c79b53fad244aa1a126b428abfe6b0e8bdb44b75e3a75a0a2b12f18935862eb5ce155e4ce89e215c3fb5b9825e0daf636dc19878b427364e63b"
+
+[update]
+[update.modrinth]
+mod-id = "BLhlecF5"
+version = "oacN9uOJ"

@@ -1,0 +1,13 @@
+name = "PND's Skyblock Modpack"
+author = "PND"
+version = "1.7.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "98870c1ab5c0063a270fdefcfd841403a8326a88701088f5f2c955f90dde18a9"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
